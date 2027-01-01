@@ -1,5 +1,7 @@
 # service-log
 
+![tests](https://img.shields.io/github/actions/workflow/status/sudeekshith-acharya/service-log/tests.yml?branch=main&label=tests)
+
 A small JSON API for keeping a record of what you spent on a vehicle: every service, its date, the odometer reading, the cost, and a note. It answers the two questions a service history is actually for: what has this bike cost me per kilometre, and when is the next service due.
 
 Python standard library only. No framework, no database server, no dependencies to install: `http.server` and `sqlite3` are enough for something this size, and the whole thing runs with one command.
